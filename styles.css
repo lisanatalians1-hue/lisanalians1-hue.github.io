@@ -1,0 +1,296 @@
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(45deg, #007bff, #6610f2);
+}
+
+.bg-gradient-hero {
+  background-image: url("lembaga.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.bg-gradient-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.hero h1,
+.hero p {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.bg-gradient-news {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+}
+
+.bg-gradient-contact {
+  background: linear-gradient(45deg, #f093fb, #f5576c);
+}
+
+.hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.animate-fade-in {
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-bounce {
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.animate-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.animate-img {
+  transition: transform 0.3s;
+}
+
+.animate-img:hover {
+  transform: scale(1.1);
+}
+
+.menu-link {
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.menu-link:hover {
+  color: #ffd700 !important;
+  transform: scale(1.1);
+}
+
+.menu-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  background-color: #ffd700;
+  transition: all 0.3s ease;
+}
+
+.menu-link:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+.section-highlight {
+  border-left: 5px solid #007bff;
+  animation: highlight 0.5s ease-in-out;
+}
+
+@keyframes highlight {
+  0% {
+    border-left-color: transparent;
+  }
+  50% {
+    border-left-color: #007bff;
+  }
+  100% {
+    border-left-color: #007bff;
+  }
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+}
+
+.btn {
+  border-radius: 25px;
+}
+
+footer {
+  margin-top: auto;
+}
+.logo-img {
+  height: 40px;
+  width: auto;
+  max-width: 100px;
+  object-fit: contain;
+  border-radius: 5px;
+}
+/* Warna teks Galeri Kegiatan Sekolah */
+.activities-title {
+  color: #0a1f44; /* biru tua */
+}
+
+.activities-subtitle {
+  color: #000000; /* hitam */
+}
+/* Styling untuk gambar bulat */
+.img-circle {
+  border-radius: 50%;
+  width: 200px; 
+  height: 200px; 
+  object-fit: cover; 
+  margin: 0 auto; 
+}
+
+/* Styling untuk gambar segi empat */
+.img-rectangle {
+  width: 100%; 
+  height: 250px; 
+  object-fit: cover; 
+  border-radius: 10px; 
+
+  .profile-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* BIODATA */
+.profile-biodata {
+  flex: 1;
+}
+
+.profile-biodata h4 {
+  color: #2a5298;
+  font-weight: bold;
+}
+
+.profile-biodata .jabatan {
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.profile-biodata p {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+/* FOTO */
+.profile-photo img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 5px solid #2a5298;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .profile-wrapper {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+}
+
+/* WRAPPER PROFIL - PAKSA SEJAJAR */
+.profile-wrapper {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* BIODATA KIRI */
+.profile-biodata {
+  width: 70%;
+}
+
+.profile-biodata h4 {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1e3c72;
+}
+
+.profile-biodata .jabatan {
+  font-size: 15px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.profile-biodata p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* FOTO KANAN - KECIL & BULAT */
+.profile-photo {
+  width: 30%;
+  text-align: right;
+}
+
+.profile-photo img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #1e3c72;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+  .profile-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-photo {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+  }
+}

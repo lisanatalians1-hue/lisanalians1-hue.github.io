@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PROFIL YPHM</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Ikon Font Awesome untuk tampilan lebih menarik -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header dengan Navigasi yang Lebih Menarik -->
+    <header class="bg-gradient-primary text-white shadow-lg">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+          <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+            <!-- Elemen gambar logo yang kosong, ganti src dengan path logo sekolah Anda -->
+            <img src="logo.png" alt="Logo Sekolah" class="logo-img me-2" />
+            PROFIL YPHM
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#home"
+                  ><i class="fas fa-home"></i> Beranda</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#about"
+                  ><i class="fas fa-info-circle"></i> Tentang</a
+                >
+                <li class="nav-item">
+                  <a class="nav-link menu-link" href="#staff"><i class="fas fa-users"></i> Staf Sekolah</a>
+                </li>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#news"
+                  ><i class="fas fa-newspaper"></i> Berita</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#schedule"
+                  ><i class="fas fa-calendar-alt"></i> Jadwal</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#gallery"
+                  ><i class="fas fa-images"></i> Fasilitas</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#activities"
+                  ><i class="fas fa-calendar-check"></i> Kegiatan</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#location"
+                  ><i class="fas fa-map-marker-alt"></i> Lokasi</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link menu-link" href="#contact"
+                  ><i class="fas fa-envelope"></i> Kontak</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Beranda dengan Desain Lebih Menarik -->
+    <section
+      id="home"
+      class="hero py-5 text-center ripple-container"
+      style="
+        background-image: url('lapangan.jpeg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+        min-height: 100vh;
+      "
+    >
+      <!-- Overlay opsional untuk keterbacaan teks yang lebih baik -->
+      <div
+        style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background-color: rgba(0, 0, 0, 0.4);
+          z-index: 1;
+        "
+      ></div>
+
+      <div class="container" style="position: relative; z-index: 2">
+        <h1 class="display-4 fw-bold animate-fade-in text-white">
+          SELAMAT DATANG DI YAYASAN PENDIDIKAN HIDAYATUL MUBTADIIN
+        </h1>
+        <p class="lead animate-fade-in text-white">
+          Pusat Informasi Akademik dan Kegiatan Sekolah
+        </p>
+        <button
+          class="btn btn-light btn-lg shadow animate-bounce"
+          onclick="alert('Selamat datang!')"
+        >
+          Mulai Jelajah
+        </button>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section id="about" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-primary fw-bold">
+          <i class="fas fa-book"></i> Tentang Sekolah
+        </h2>
+        <p class="animate-fade-in">
+          Yayasan Pendidikan Hidayatul Mubtadiin merupakan salah satu lembaga
+          pendidikan swasta yang berlokasi di Jalan Kampung Baru I, Desa Sungai
+          Ambawang, Kabupaten Kubu Raya, Kalimantan Barat. Yayasan ini
+          menyelenggarakan pendidikan formal dan keagamaan yang meliputi jenjang
+          PAUD, SD, SMP, SMA, serta pondok pesantren. Seluruh satuan pendidikan
+          dikelola dengan mengintegrasikan kurikulum pendidikan umum dan
+          pendidikan agama Islam guna membentuk peserta didik yang berilmu,
+          berakhlak mulia, dan berkarakter Islami. Secara historis, Yayasan
+          Pendidikan Hidayatul Mubtadiin didirikan pada tahun 1967 atas prakarsa
+          Abah Kiai Zaini Muhammad Nur, seorang tokoh masyarakat Kampung Baru
+          yang memiliki kepedulian besar terhadap perkembangan pendidikan dan
+          dakwah Islam di wilayah tersebut. Dalam upaya membangun pendidikan
+          berbasis keagamaan, beliau mengundang guru tugas dari Pondok Pesantren
+          Lirboyo untuk membantu merintis dan mengembangkan lembaga pendidikan
+          ini. Atas saran dan dukungan guru tugas tersebut, didirikanlah sebuah
+          lembaga pendidikan bernama Pondok Pesantren Hidayatul Mubtadiin.
+          Seiring dengan meningkatnya kepercayaan masyarakat dan kebutuhan akan
+          pendidikan yang lebih luas, Pondok Pesantren Hidayatul Mubtadiin
+          kemudian berkembang menjadi sebuah yayasan pendidikan yang menaungi
+          berbagai jenjang pendidikan formal dan keagamaan. Perkembangan ini
+          menunjukkan komitmen yayasan dalam menyediakan layanan pendidikan yang
+          berkualitas serta berlandaskan nilai-nilai Islam, sekaligus berperan
+          aktif dalam mencerdaskan dan membina generasi muda di lingkungan
+          sekitarnya.
+        </p>
+      </div>
+      <div class="text-end mt-4">
+  <a href="#home" class="btn btn-primary btn-lg">Home</a>
+</div>
+    </section>
+    <!-- Kepala Sekolah dan Guru-Guru -->
+    <section id="staff" class="py-5 bg-blue">
+      <div class="container">
+        <h2 class="text-primary fw-bold">
+          <i class="fas fa-users"></i> Kepala Sekolah dan Guru-Guru
+        </h2>
+        <p class="animate-fade-in">
+          Berkenalan dengan kepala sekolah dan para guru yang berdedikasi di
+          Yayasan Pendidikan Hidayatul Mubtadiin.
+        </p>
+
+        <div class="row mb-4">
+          <!-- Foto 1: Kepala Sekolah (Bulat) -->
+          <div class="col-md-3 mb-4">
+            <div class="text-center">
+              <img
+                src="paud.jpeg"
+                class="img-fluid img-circle shadow animate-img"
+                alt="Foto Kepala Sekolah"
+              />
+              <h5 class="mt-3">KHOIRUNNISA, S.Pd.I</h5>
+              <p>Kepala Sekolah PAUD Hidayatul Mubtadiin</p>
+            </div>
+          </div>
+          <!-- Foto 2: Guru 1 (Bulat) -->
+          <div class="col-md-3 mb-4">
+            <div class="text-center">
+              <img
+                src="mi.png"
+                class="img-fluid img-circle shadow animate-img"
+                alt="Foto Guru 1"
+              />
+              <h5 class="mt-3">KIAI AMIN, S.Pd.I</h5>
+              <p>Kepala Sekolah Madrasah Ibtidaiyah</p>
+            </div>
+          </div>
+          <!-- Foto 3: Guru 2 (Bulat) -->
+          <div class="col-md-3 mb-4">
+            <div class="text-center">
+              <img
+                src="mts.png"
+                class="img-fluid img-circle shadow animate-img"
+                alt="Foto Guru 2"
+              />
+              <h5 class="mt-3">KIAI HAMDANI, S.Pd.,M.Pd</h5>
+              <p>Kepala Sekolah Madrasah Tsanawiyah</p>
+            </div>
+          </div>
+          <!-- Foto 4: Guru 3 (Bulat) -->
+          <div class="col-md-3 mb-4">
+            <div class="text-center">
+              <img
+                src="MA.jpeg"
+                class="img-fluid img-circle shadow animate-img"
+                alt="Foto Guru 3"
+              />
+              <h5 class="mt-3">SARIMAN, S.Pd.,M.Pd</h5>
+              <p>Kepala Sekolah Madrasah Aliyah</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <!-- Foto 5: Guru 4 (Segi Empat) -->
+          <div class="col-md-6 mb-4">
+            <div class="text-center">
+              <img
+                src="guru1.jpeg"
+                class="img-fluid img-rectangle shadow animate-img"
+                alt="Foto Guru 4"
+              />
+              <h5 class="mt-3">GURU GURU YPHM</h5>
+              <p>
+                Tenaga pendidik jenjang PAUD, MI, MTs, dan MA di Yayasan
+                Pendidikan Hidayatul Mubtadiin sebagai wujud kebersamaan dan
+                komitmen dalam menyelenggarakan pendidikan.
+              </p>
+            </div>
+          </div>
+          <!-- Foto 6: Guru 5 (Segi Empat) -->
+          <div class="col-md-6 mb-4">
+            <div class="text-center">
+              <img
+                src="guru2.jpeg"
+                class="img-fluid img-rectangle shadow animate-img"
+                alt="Foto Guru 5"
+              />
+              <h5 class="mt-3">GURU GURU YPHM</h5>
+              <p>Tenaga pendidik profesional yang berdedikasi tinggi dalam mendidik dan membimbing peserta didik secara berkelanjutan demi terwujudnya generasi yang berilmu, berakhlak, dan berprestasi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-end mt-4">
+  <a href="#home" class="btn btn-primary btn-lg">Home</a>
+</div>
+    </section>
+
+    <!-- Berita -->
+    <section id="news" class="py-5 bg-gradient-news">
+      <div class="container">
+        <h2 class="text-white fw-bold">
+          <i class="fas fa-bullhorn"></i> Berita Terbaru
+        </h2>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="card shadow-lg animate-card">
+              <img src="kalender.jpeg" class="card-img-top" alt="Berita 1" />
+              <div class="card-body">
+                <h5 class="card-title">
+                  KALENDER MASHIDAYATUL MUBTADIIN 2025-2026
+                </h5>
+                <p class="card-text">
+                  Kalender akademik adalah pedoman jadwal kegiatan pendidikan
+                  selama satu tahun ajaran yang meliputi waktu pembelajaran,
+                  penilaian, ujian, dan libur sekolah sebagai acuan pelaksanaan
+                  kegiatan akademik..
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card shadow-lg animate-card">
+              <img src="surat.jpeg" class="card-img-top" alt="Berita 2" />
+              <div class="card-body">
+                <h5 class="card-title">SURAT EDARAN</h5>
+                <p class="card-text">
+                  Surat edaran adalah surat resmi yang digunakan untuk
+                  menyampaikan informasi, pemberitahuan, atau imbauan kepada
+                  pihak terkait agar diketahui dan dilaksanakan sesuai ketentuan
+                  yang disampaikan.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card shadow-lg animate-card">
+              <img src="prestasi.jpeg" class="card-img-top" alt="Berita 3" />
+              <div class="card-body">
+                <h5 class="card-title">
+                  Prestasi Siswa YPHM Tingkat SMP dan SMA pada Ajang IPOSKA
+                </h5>
+                <p class="card-text">
+                  IPOSKA (Ikatan Pelajar OSIS Khatulistiwa) merupakan ajang
+                  perlombaan yang diselenggarakan di Desa Korek, Kecamatan
+                  Sungai Ambawang, Kabupaten Kubu Raya dan pada tahun 2025
+                  dilaksanakan untuk ke-16 kalinya. Kegiatan ini bertujuan
+                  melatih prestasi dan semangat berkompetisi siswa SMP dan SMA
+                  se-Kalimantan Barat. Raihan Prestasi Siswa YPHM Tingkat SMP
+                  dan SMA Tingkat MTs: MSQ Juara 2. Cerdas Cermat Juara 2. Duta
+                  Pelajar Putra Juara 2. Puisi Putra Juara 3. Pidato Bhs.
+                  Inggris Juara 2. Volly Putra Juara 1. TAkraw Juara 1. Tingkat
+                  MA: MSQ Juara 3. Pidato Bhs. Indonesia Putra Juara 2. Pidato
+                  Bhs. Indonesia Putri Juara 2. Pidato Bhs. Inggris Juara 3.
+                  Duta Pelajar Putra Juara 3. Duta Pelajar Putri Juara 3. Poster
+                  Juara 3. Puisi Putra Juara 3. Cerdas Cermat Juara 2. Takraw
+                  Juara Juara 2. Tenis Meja putri Juara Juara 2. Catur Putri
+                  Juara 2
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-end mt-4">
+  <a href="#home" class="btn btn-light btn-lg">Home</a>
+</div>
+    </section>
+
+    <!-- Jadwal -->
+    <section id="schedule" class="py-5">
+      <div class="container">
+        <h2 class="text-primary fw-bold">
+          <i class="fas fa-clock"></i> Jadwal Pelajaran
+        </h2>
+        <div class="table-responsive">
+          <table class="table table-striped table-hover shadow">
+            <thead class="table-dark">
+              <tr>
+                <th>Hari</th>
+                <th>Mata Pelajaran</th>
+                <th>Waktu</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Senin</td>
+                <td>Pelajaran Wajib</td>
+                <td>7.30: - 12:00</td>
+              </tr>
+              <tr>
+                <td>Selasa</td>
+                <td>Pelajaran Wajib</td>
+                <td>7:30 - 12:00</td>
+              </tr>
+              <tr>
+                <td>Rabu</td>
+                <td>Pelajaran Wajib</td>
+                <td>7:30 - 12:00</td>
+              </tr>
+              <tr>
+                <td>Kamis</td>
+                <td>Pelajaran Wajib</td>
+                <td>7:30 - 12:00</td>
+              </tr>
+              <tr>
+                <td>Jumat</td>
+                <td>Pelajaran Wajib</td>
+                <td>7:30 - 11:30</td>
+              </tr>
+              <tr>
+                <td>Sabtu</td>
+                <td>Olahraga</td>
+                <td>7:30 - 12:00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="text-end mt-4">
+  <a href="#home" class="btn btn-primary btn-lg">Home</a>
+</div>
+    </section>
+
+    <!-- Galeri Fasilitas -->
+    <section id="gallery" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-primary fw-bold">
+          <i class="fas fa-camera"></i> Fasilitas
+        </h2>
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <img
+              src="lab.jpeg"
+              class="img-fluid rounded shadow animate-img"
+              alt="Gambar 1"
+            />
+            <p>LAB KOMPUTER</p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <img
+              src="perpus.jpeg"
+              class="img-fluid rounded shadow animate-img"
+              alt="Gambar 2"
+            />
+            <p>PERPUSTAKAAN</p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <img
+              src="lapangan.jpeg"
+              class="img-fluid rounded shadow animate-img"
+              alt="Gambar 3"
+            />
+            <p>LAPANGAN OLAHRAGA</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-end mt-4">
+  <a href="#home" class="btn btn-primary btn-lg">Home</a>
+</div>
+    </section>
+
+    <!-- Galeri Kegiatan Sekolah (Baru Ditambahkan) -->
+    <section id="activities" class="py-5 bg-gradient-activities">
+      <div class="container">
+        <h2 class="fw-bold activities-title">
+          <i class="fas fa-calendar-check"></i> Galeri Kegiatan Sekolah
+        </h2>
+        <p class="activities-subtitle">
+          Berikut adalah beberapa kegiatan menarik yang telah diadakan di YPHM.
+        </p>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div
+              class="activity-card position-relative overflow-hidden rounded shadow animate-card"
+            >
+              <img
+                src="sholat.jpeg"
+                class="img-fluid"
+                alt="Kegiatan 1: Upacara Bendera"
+              />
+              <div class="activity-overlay">
+                <h5>Sholat Dhuha Berjemaah</h5>
+                <p>
+                  Kegiatan rutin untuk meningkatkan keimanan, dan menanamkan
+                  kedisiplinan siswa .
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div
+              class="activity-card position-relative overflow-hidden rounded shadow animate-card"
+            >
+              <img
+                src="upacara.jpeg"
+                class="img-fluid"
+                alt="Kegiatan 2: Lomba Olahraga"
+              />
+              <div class="activity-overlay">
+                <h5>Upacara 17 Agustus</h5>
+                <p>
+                  memperingati Hari Kemerdekaan, menumbuhkan rasa nasionalisme,
+                  dan menghargai jasa para pahlawan..
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div
+              class="activity-card position-relative overflow-hidden rounded shadow animate-card"
+            >
+              <img
+                src="wisuda.jpeg"
+                class="img-fluid"
+                alt="Kegiatan 3: Study Tour"
+              />
+              <div class="activity-overlay">
+                <h5>Pelepasan Siswa/i</h5>
+                <p>
+                  menghargai pencapaian siswa, menandai kelulusan, dan
+                  memberikan motivasi untuk melanjutkan ke jenjang berikutnya..
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div
+              class="activity-card position-relative overflow-hidden rounded shadow animate-card"
+            >
+              <img
+                src="pawai.jpeg"
+                class="img-fluid"
+                alt="Kegiatan 4: Hari Santri"
+              />
+              <div class="activity-overlay">
+                <h5>Hari Pahlawan</h5>
+                <p>
+                  Pawai Hari Pahlawan bertujuan untuk menghormati jasa pahlawan
+                  dan menumbuhkan semangat nasionalisme.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div
+              class="activity-card position-relative overflow-hidden rounded shadow animate-card"
+            >
+              <img
+                src="santri.jpeg"
+                class="img-fluid"
+                alt="Kegiatan 5: Pentas Seni"
+              />
+              <div class="activity-overlay">
+                <h5>Hari Santri Nasional</h5>
+                <p>
+                  menghargai peran santri dalam perjuangan bangsa dan
+                  menumbuhkan semangat kebangsaan serta keagamaan..
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div
+              class="activity-card position-relative overflow-hidden rounded shadow animate-card"
+            >
+              <img
+                src="scoll.jpeg"
+                class="img-fluid"
+                alt="Kegiatan 6: Bakti Sosial"
+              />
+              <div class="activity-overlay">
+                <h5>School meeting</h5>
+                <p>
+                  mempererat kebersamaan, mengembangkan bakat siswa, dan mengisi
+                  waktu sekolah dengan kegiatan positif..
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-end mt-4">
+  <a href="#home" class="btn btn-light btn-lg">Home</a>
+</div>
+    </section>
+    <!-- Lokasi Sekolah -->
+    <section id="location" class="py-5">
+      <div class="container">
+        <h2 class="text-primary fw-bold">
+          <i class="fas fa-map-marker-alt"></i> Lokasi Sekolah
+        </h2>
+        <p>Temukan lokasi Sekolah YPHM di peta di bawah ini.</p>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.813007507314!2d109.48966997349414!3d-0.09350273548249256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e1d538a5fbc892d%3A0xef8b53ded1875ff7!2sPondok%20Pesantren%20Hidayatul%20Mubtadiin!5e0!3m2!1sid!2sid!4v1765811962405!5m2!1sid!2sid"
+          width="100%"
+          height="400"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+      <div class="text-end mt-4">
+  <a href="#home" class="btn btn-primary btn-lg">Home</a>
+</div>
+    </section>
+
+  <section id="contact" class="py-5 bg-gradient-contact">
+  <div class="container">
+    <h2 class="text-white fw-bold text-center mb-4">
+      <i class="fas fa-user"></i>  Kontak Sekolah
+    </h2>
+
+    <div class="profile-wrapper">
+      <!-- BIODATA KIRI -->
+      <div class="profile-biodata">
+        <h4>SARIMAN, S.Pd.,M.Pd</h4>
+        <p class="jabatan">Narahubung</p>
+
+        <p><i class="fas fa-school"></i> Yayasan Pendidikan Hidayatul Mubtadiin</p>
+        <p><i class="fas fa-id-card"></i> NIP: 197506152010011007</p>
+        <p><i class="fas fa-phone"></i> 085828619648</p>
+        <p><i class="fas fa-envelope"></i> @yayasanpmh.sch.id</p>
+      </div>
+    </div>
+  </div>
+  <div class="text-end mt-4">
+  <a href="#home" class="btn btn-primary btn-lg">Home</a>
+</div>
+</section>
+
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+      <p>
+        &copy; 2026 PROFIL Sekolah YPHM. Dibuat oleh kelompok 5 bertujuan
+        untuk mempermudah penyampaian Informasi sekolah secara Digital
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
